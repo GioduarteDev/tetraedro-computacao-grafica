@@ -42,7 +42,7 @@ Para personalizar a versão kawaii, edite no começo do arquivo:
 
 ```python
 NOME = "Gio"                           # faixa de abertura
-TEXTOS_FACES = ["G", "I", "O", "GIO"]  # texto de cada face
+TEXTOS_FACES = ["G", "I", "O", "GIO"]  # texto de cada face do meu apelido
 ```
 
 ## Arquivos
